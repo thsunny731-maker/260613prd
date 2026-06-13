@@ -88,7 +88,7 @@ function App() {
     <div style={{ padding: '2rem', display: 'flex', flexDirection: 'column', alignItems: 'center', flex: 1 }}>
       <header style={{ width: '100%', display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '3rem' }}>
         <h1 style={{ color: 'var(--neon-cyan)', textShadow: '0 0 10px var(--neon-cyan)', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-          🚀 RANDOM PRESENTER
+          🚀 랜덤뽑기
         </h1>
         <button className="btn-neon" style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', padding: '0.5rem 1rem' }} onClick={() => setIsManagerOpen(true)}>
           <Users size={20} /> 명단 관리
